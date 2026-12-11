@@ -1,0 +1,14 @@
+def Desaider() -> bool:
+    playerChoise = input("Выбери: орёл или решка?").strip().lower()
+    return playerChoise =="орёл"
+def IsWis(coin:int , playerChoise:bool):
+    if coin == playerChoise:
+        print("Победа")
+    else:
+        print("Поражение")
+def Main():
+    import random
+    coin = random.randint(0,1)
+    playerChoise = Desaider()
+    IsWis(coin,playerChoise)
+Main()    
